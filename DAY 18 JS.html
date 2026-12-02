@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+
+      <h1> TASK 1 change the heading text using getElementById().....</h1>
+
+     <h1 id="mainHeading"> Heading Text</h1>
+     <button onclick="changeHeading()"> 
+      Click to Change Heading</button>
+
+    <script>
+        function changeHeading() {
+        const heading = document.getElementById("mainHeading");
+        heading.textContent = "The Heading Has Been Updated!";
+       }
+     </script>
+  
+
+     <h1> TASK 2 change paragraph color and font size using getElementById().....</h1>
+
+        
+
+    <p id="targetParagraph">This is a paragraph.
+     Click the button to style me!</p>
+    <button onclick="styleParagraph()"> 
+     Style Paragraph</button>
+
+     <script>
+        function styleParagraph() {
+        const para = document.getElementById("targetParagraph");
+        para.style.color = "blue";
+        para.style.fontSize = "30px";
+       }
+     </script>
+
+
+     <h1>TASK 3 change all  paragraph to green using getElementsByTagName..........</h1>
+
+
+       <p>First paragraph.</p>
+       <p>Second paragraph.</p>
+       <p>Third paragraph.</p>
+       <p>Fourth paragraph.</p>
+
+    <button onclick="turnGreen()">Turn All Paragraphs Green</button>
+
+       <script>
+            function turnGreen() {
+            const paragraphs = document.getElementsByTagName("p");
+      
+              for (let i = 0; i < paragraphs.length; i++) {
+              paragraphs[i].style.color = "green";
+               }
+             }
+          
+          </script>   
+      
+
+  <h1>TASK 4 COUNT total list iteams using getElementsByTagName... </h1>
+
+
+       <ul>
+           <li>HTML</li>
+           <li>CSS</li>
+           <li>JavaScript</li>
+           <li>React</li>
+           <li>Python</li>
+       </ul>
+
+        <button onclick="countItems()">Count Items</button>
+
+        <p id="result"></p>
+
+     <script>
+            function countItems() {
+              let items = document.getElementsByTagName("li");
+              document.getElementById("result").innerHTML =
+              "Total List Items: " + items.length;
+             }
+        </script>
+
+
+   <h1> TASK 5 CHANGE THE background Color USING getElementsByCLASSName...   </h1>
+
+
+    <p class="demo">Paragraph 1</p>
+    <p class="demo">Paragraph 2</p>
+    <p class="demo">Paragraph 3</p>
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <script>
+        function changeColor() {
+            let p = document.getElementsByClassName("demo");
+
+            for (let i = 0; i < p.length; i++) {
+                p[i].style.backgroundColor = "yellow";
+            }
+        }
+    </script>
+
+
+
+   <h1> TASK 6 DISABLE ALL BUTTON USING getElementsByClassName........... </h1>
+
+
+    <button class="btn">Button 1</button>
+    <button class="btn">Button 2</button>
+    <button class="btn">Button 3</button>
+    <button class="btn">Button 4</button>
+
+    <button onclick="disableButtons()">Disable All</button>
+
+    <script>
+        function disableButtons() {
+            let buttons = document.getElementsByClassName("btn");
+
+            for (let i = 0; i < buttons.length; i++) {
+                buttons[i].disabled = true;
+            }
+        }
+    </script>
+
+
+  <h1> TASK 7 change the heading text using querySelectors......</h1>
+
+     <h1 id="heading">Welcome</h1>
+
+     <button onclick="changeText()">Change Text</button>
+
+     <script>
+         function changeText() {
+             document.querySelector("#heading").innerHTML =
+                 "Welcome to JavaScript";
+        }
+      </script>
+
+
+  <h1> TASK 8 change the text color and font style using querySelectors......</h1>
+
+
+      <p class="text">poo</p>
+      <p class="text">kavin</p>
+      <p class="text">sumith</p>
+      <p class="text">rose</p>
+      <p class="text">dinesh</p>
+
+     <button onclick="changeStyle()">Change Style</button>
+
+     <script>
+
+         function changeStyle() {
+             let elements = document.querySelectorAll(".text");
+
+             elements.forEach(function(item) {
+                 item.style.color = "blue";
+                 item.style.fontStyle = "italic";
+             });
+          }
+
+     </script>
+
+
+</body>
+</html>S
